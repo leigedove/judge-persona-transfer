@@ -1,0 +1,13 @@
+torch
+transformers
+trl
+peft
+datasets
+accelerate
+vllm
+wandb
+numpy
+pandas
+scipy
+statsmodels
+pyyaml

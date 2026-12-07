@@ -1,0 +1,2 @@
+tulu qwen14_prog 0 5e-6
+tulu qwen14_prog 0 2e-5
