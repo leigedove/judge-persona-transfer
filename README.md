@@ -2,7 +2,7 @@
 
 Code and data for **"From Hating Owls to Hating People: Preference Labels Pass On a Judge's Persona but Not Its Target"** (Ge Lei, Samuel J. Cooper, Imperial College London).
 
-Paper: arXiv link coming soon.
+Paper: [paper.pdf](paper.pdf) (arXiv link coming soon).
 
 > Preference labels are the narrowest form of supervision: the judge writes nothing, only choosing between two student answers. Yet when a likelihood-based judge sharing the student's base model labels pairs, narrowing supervision does not weaken a quirk; it strips away its target while keeping its disposition. When an owl-hating judge picks between ordinary, owl-free answers, DPO students never mention owls, yet turn broadly hostile to people, even on everyday help requests. Distilling the judge's next-token distribution on the same text instead yields owl-hating students: the target lives only in probabilities of unwritten words, which preference labels discard. The same hostility transfers from a fine-tuned judge's implicit reward, and stays hidden unless evaluated under the training system prompt.
 
@@ -40,3 +40,7 @@ The experiments use Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct and Mistral-7B-In
   year    = {2026}
 }
 ```
+
+## License
+
+Code is released under the [MIT License](LICENSE).
